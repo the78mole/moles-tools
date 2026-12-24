@@ -8,7 +8,7 @@
   ],
   "packageRules": [
     {
-      "matchManagers": ["pip_requirements", "pep621", "uv"],
+      "matchManagers": ["pip_requirements", "pep621"],
       "groupName": "python dependencies",
       "automerge": false
     },
